@@ -40,7 +40,6 @@ Alternatively, run `npm run dev:backend` and `npm run dev:frontend` in separate 
 
 ## Important current limitations
 - The AI service is a starter only; Gemini analysis is not yet implemented.
-- Complaint photo upload is not yet implemented.
 - The current source has not been fully validated end-to-end in this packaged copy. Test each workflow locally before deployment.
 - Frontend Firebase web configuration is currently present in `frontend/src/lib/firebase.ts`; review Firebase authorized domains and security rules before using real users.
 
